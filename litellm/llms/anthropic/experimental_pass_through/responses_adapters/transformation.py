@@ -203,6 +203,7 @@ class LiteLLMAnthropicToResponsesAPIAdapter:
                 func_tool["description"] = tool_dict["description"]
             if "input_schema" in tool_dict:
                 func_tool["parameters"] = tool_dict["input_schema"]
+            func_tool["strict"] = False
             result.append(func_tool)
         return result
 
